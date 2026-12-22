@@ -266,12 +266,8 @@ This analysis provides higher-resolution cell-cell communication information acr
 
 Raw and processed sequencing data are not included in this GitHub repository.
 
-Large files, including raw count matrices, processed Seurat objects, intermediate R objects, and generated result tables, should be obtained from the associated public data repository once available.
-
-Placeholder accession:
-
 ```text
-GEO accession: GSE
+Zenodo: https://doi.org/10.5281/zenodo.23393934.
 ```
 
 
