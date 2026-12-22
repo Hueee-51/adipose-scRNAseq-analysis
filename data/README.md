@@ -81,8 +81,8 @@ These files are excluded through `.gitignore` to avoid uploading large or unpubl
 
 ## Data availability
 
-Raw and processed scRNA-seq data will be available through the associated public data repository once released.
+Processed scRNA-seq count matrices and cell metadata are available on Zenodo (https://doi.org/10.5281/zenodo.23393934).
 
 ```text
-GEO accession: GSE00000
+Zenodo: https://doi.org/10.5281/zenodo.23393934
 ```
