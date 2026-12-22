@@ -7,7 +7,7 @@
 
 # This script provides a public skeleton of the QC workflow used for
 # single-cell RNA-seq analysis. Raw and processed count matrices are
-# available through GEO. 
+# available through Zenodo. 
 
 # -----------------------------
 # 1. Load packages
@@ -38,7 +38,7 @@ qc_params <- list(
 # -----------------------------
 
 # Replace the example sample IDs and paths with the corresponding
-# GEO-downloaded or locally stored count matrices.
+# Zenodo-downloaded or locally stored count matrices.
 
 sample_info <- tibble::tribble(
   ~sample_id,   ~condition, ~matrix_dir,
@@ -241,7 +241,7 @@ run_sample_qc <- function(sample_id, condition, matrix_dir, params) {
   
   # Save filtered object
   # Large Seurat objects should not be committed to GitHub.
-  # They should be saved locally or deposited in GEO.
+  # They should be saved locally or deposited in Zenodo.
   dir.create("data/processed", recursive = TRUE, showWarnings = FALSE)
   saveRDS(
     seurat_obj_filtered,
