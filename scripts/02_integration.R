@@ -30,7 +30,7 @@ dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
 
 # Example sample table.
 # Replace these example sample IDs and file paths with locally generated
-# QC-filtered Seurat objects or GEO-downloaded processed objects.
+# locally generated QC-filtered Seurat objects.
 
 sample_info <- tibble::tribble(
   ~sample_id,   ~condition, ~file_path,
