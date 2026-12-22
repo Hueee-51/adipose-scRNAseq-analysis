@@ -342,7 +342,7 @@ Because Seurat clustering results can depend on software versions, package updat
 If using or referring to this workflow, please cite the associated manuscript once available.
 
 ```text
-Citation information will be added upon publication.
+Yi Hu et al., Single-cell transcriptomics reveals maladaptive immunovascular remodeling in response to metabolic stress in adipose tissue.Sci. Adv.12,eaei8903(2026).DOI:10.1126/sciadv.aei8903
 ```
 
 ---
